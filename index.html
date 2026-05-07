@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Accurate Education — Your Path to the Right College</title>
+<meta name="description" content="Accurate Education, Patna — Trusted education consultancy helping students secure admissions in top colleges across India and abroad." />
+<style>
+  /* ---------- Base ---------- */
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --primary: #1e6feb;
+    --primary-dark: #1554c4;
+    --accent: #ff7a30;
+    --bg: #ffffff;
+    --bg-soft: #f6f8fc;
+    --text: #1a2238;
+    --text-soft: #5b657a;
+    --border: #e6ebf2;
+    --shadow: 0 6px 24px rgba(20, 40, 80, 0.06);
+    --radius: 14px;
+  }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--primary); text-decoration: none; }
+  img { max-width: 100%; display: block; }
+  .container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 80px 0; }
+  h1, h2, h3 { line-height: 1.25; color: var(--text); }
+  h2 { font-size: 2rem; margin-bottom: 12px; text-align: center; }
+  .section-sub {
+    text-align: center;
+    color: var(--text-soft);
+    max-width: 640px;
+    margin: 0 auto 48px;
+  }
+
+  /* ---------- Header ---------- */
+  header {
+    position: sticky;
+    top: 0;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: saturate(180%) blur(10px);
+    border-bottom: 1px solid var(--border);
+    z-index: 100;
+  }
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+  }
+  .logo {
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .logo-mark {
+    width: 32px; height: 32px;
+    background: var(--primary);
+    color: #fff;
+    border-radius: 8px;
+    display: grid; place-items: center;
+    font-weight: 700;
+    font-size: 0.95rem;
+  }
+  .nav ul {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+  }
+  .nav ul a {
+    color: var(--text-soft);
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: color 0.2s;
+  }
+  .nav ul a:hover { color: var(--primary); }
+  .menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: var(--text);
+  }
+
+  /* ---------- Buttons ---------- */
+  .btn {
+    display: inline-block;
+    padding: 12px 26px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: transform 0.15s, box-shadow 0.2s, background 0.2s;
+    cursor: pointer;
+    border: none;
+  }
+  .btn-primary {
+    background: var(--primary);
+    color: #fff;
+  }
+  .btn-primary:hover {
+    background: var(--primary-dark);
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(30, 111, 235, 0.25);
+  }
+  .btn-outline {
+    background: transparent;
+    color: var(--primary);
+    border: 1.5px solid var(--primary);
+  }
+  .btn-outline:hover { background: var(--primary); color: #fff; }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    background: linear-gradient(180deg, #f6f9ff 0%, #ffffff 100%);
+    padding: 90px 0 80px;
+    text-align: center;
+  }
+  .hero-eyebrow {
+    display: inline-block;
+    background: #e8f0ff;
+    color: var(--primary);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+  }
+  .hero h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    max-width: 820px;
+    margin: 0 auto 18px;
+    letter-spacing: -0.02em;
+  }
+  .hero h1 span { color: var(--primary); }
+  .hero p {
+    font-size: 1.15rem;
+    color: var(--text-soft);
+    max-width: 620px;
+    margin: 0 auto 32px;
+  }
+  .hero-cta {
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .hero-stats {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 60px;
+    flex-wrap: wrap;
+  }
+  .stat-num {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary);
+  }
+  .stat-label {
+    color: var(--text-soft);
+    font-size: 0.9rem;
+  }
+
+  /* ---------- About ---------- */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+  .about-text h2 { text-align: left; }
+  .about-text p {
+    color: var(--text-soft);
+    margin-bottom: 16px;
+  }
+  .about-features {
+    list-style: none;
+    margin-top: 20px;
+  }
+  .about-features li {
+    padding: 10px 0;
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .check {
+    width: 22px; height: 22px;
+    background: #e8f5ec;
+    color: #1a9a4a;
+    border-radius: 50%;
+    display: grid; place-items: center;
+    font-size: 0.85rem;
+    flex-shrink: 0;
+  }
+  .about-visual {
+    background: linear-gradient(135deg, #1e6feb 0%, #4a90ff 100%);
+    border-radius: var(--radius);
+    padding: 50px 40px;
+    color: #fff;
+    box-shadow: var(--shadow);
+  }
+  .about-visual h3 {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+  }
+  .about-visual p {
+    opacity: 0.9;
+    margin-bottom: 24px;
+  }
+  .about-visual .highlight {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 16px;
+    border-radius: 10px;
+    margin-top: 16px;
+  }
+
+  /* ---------- Courses ---------- */
+  .courses { background: var(--bg-soft); }
+  .courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+  }
+  .course-card {
+    background: #fff;
+    border-radius: var(--radius);
+    padding: 28px;
+    border: 1px solid var(--border);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .course-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
+    border-color: transparent;
+  }
+  .course-icon {
+    width: 48px; height: 48px;
+    background: #e8f0ff;
+    color: var(--primary);
+    border-radius: 12px;
+    display: grid; place-items: center;
+    font-size: 1.4rem;
+    margin-bottom: 16px;
+  }
+  .course-card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 8px;
+  }
+  .course-card p {
+    color: var(--text-soft);
+    font-size: 0.95rem;
+  }
+
+  /* ---------- Partners ---------- */
+  .partners-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 18px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  .partner {
+    background: var(--bg-soft);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 26px 18px;
+    text-align: center;
+    font-weight: 600;
+    color: var(--text);
+    transition: all 0.2s;
+  }
+  .partner:hover {
+    background: #fff;
+    border-color: var(--primary);
+    color: var(--primary);
+    transform: translateY(-2px);
+  }
+
+  /* ---------- Testimonials ---------- */
+  .testimonials { background: var(--bg-soft); }
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+  }
+  .testimonial {
+    background: #fff;
+    border-radius: var(--radius);
+    padding: 28px;
+    border: 1px solid var(--border);
+  }
+  .stars {
+    color: #f5b400;
+    margin-bottom: 12px;
+    font-size: 1rem;
+  }
+  .testimonial p {
+    color: var(--text);
+    font-style: italic;
+    margin-bottom: 20px;
+  }
+  .author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .avatar {
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: #fff;
+    display: grid; place-items: center;
+    font-weight: 600;
+  }
+  .author-info strong { display: block; font-size: 0.95rem; }
+  .author-info span {
+    color: var(--text-soft);
+    font-size: 0.85rem;
+  }
+
+  /* ---------- FAQ ---------- */
+  .faq-list {
+    max-width: 780px;
+    margin: 0 auto;
+  }
+  details {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    transition: box-shadow 0.2s;
+  }
+  details[open] {
+    box-shadow: var(--shadow);
+    border-color: var(--primary);
+  }
+  summary {
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--text);
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after {
+    content: "+";
+    font-size: 1.4rem;
+    color: var(--primary);
+    transition: transform 0.2s;
+  }
+  details[open] summary::after { content: "−"; }
+  details p {
+    margin-top: 12px;
+    color: var(--text-soft);
+  }
+
+  /* ---------- Contact ---------- */
+  .contact { background: var(--bg-soft); }
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 48px;
+  }
+  .contact-info h3 {
+    font-size: 1.4rem;
+    margin-bottom: 14px;
+  }
+  .contact-info p {
+    color: var(--text-soft);
+    margin-bottom: 24px;
+  }
+  .contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+  .contact-icon {
+    width: 40px; height: 40px;
+    background: #e8f0ff;
+    color: var(--primary);
+    border-radius: 10px;
+    display: grid; place-items: center;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+  }
+  .contact-item strong { display: block; margin-bottom: 2px; }
+  .contact-item span { color: var(--text-soft); font-size: 0.95rem; }
+
+  form {
+    background: #fff;
+    padding: 32px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+  }
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .form-group {
+    margin-bottom: 16px;
+  }
+  label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 6px;
+    color: var(--text);
+  }
+  input, select, textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-family: inherit;
+    color: var(--text);
+    background: #fff;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(30, 111, 235, 0.1);
+  }
+  textarea { resize: vertical; min-height: 100px; }
+  form .btn-primary {
+    width: 100%;
+    padding: 14px;
+    font-size: 1rem;
+    margin-top: 6px;
+  }
+  .whatsapp-note {
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--text-soft);
+    margin-top: 12px;
+  }
+
+  /* ---------- Footer ---------- */
+  footer {
+    background: #0f172a;
+    color: #cbd5e1;
+    padding: 40px 0 24px;
+    text-align: center;
+  }
+  footer .logo { color: #fff; justify-content: center; margin-bottom: 12px; }
+  footer p { font-size: 0.9rem; margin-bottom: 8px; }
+  footer .tag { color: #94a3b8; font-size: 0.85rem; }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 820px) {
+    section { padding: 60px 0; }
+    h2 { font-size: 1.6rem; }
+    .hero { padding: 60px 0; }
+    .hero h1 { font-size: 2.1rem; }
+    .hero p { font-size: 1rem; }
+    .hero-stats { gap: 30px; margin-top: 40px; }
+
+    .nav ul {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0; right: 0;
+      flex-direction: column;
+      background: #fff;
+      padding: 20px;
+      gap: 16px;
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .nav ul.show { display: flex; }
+    .menu-toggle { display: block; }
+
+    .about-grid { grid-template-columns: 1fr; gap: 40px; }
+    .about-text h2 { text-align: center; }
+    .contact-grid { grid-template-columns: 1fr; gap: 32px; }
+    .form-row { grid-template-columns: 1fr; }
+    form { padding: 24px; }
+  }
+  @media (max-width: 480px) {
+    .hero h1 { font-size: 1.8rem; }
+    .hero-cta { flex-direction: column; align-items: stretch; }
+    .stat-num { font-size: 1.6rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== Header ===== -->
+<header>
+  <div class="container nav">
+    <a href="#" class="logo">
+      <span class="logo-mark">A</span>
+      Accurate Education
+    </a>
+    <nav>
+      <ul id="navList">
+        <li><a href="#about">About</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#partners">Partners</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="menu-toggle" onclick="document.getElementById('navList').classList.toggle('show')">☰</button>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section class="hero">
+  <div class="container">
+    <span class="hero-eyebrow">🎓 Trusted by 5000+ students across Bihar</span>
+    <h1>Your Future Starts with the <span>Right Admission</span></h1>
+    <p>Accurate Education is Patna's leading admissions consultancy — guiding students into top colleges across India and abroad with honest counselling and end-to-end support.</p>
+    <div class="hero-cta">
+      <a href="#contact" class="btn btn-primary">Book Free Counselling</a>
+      <a href="#courses" class="btn btn-outline">Explore Courses</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num">5000+</div>
+        <div class="stat-label">Students Placed</div>
+      </div>
+      <div>
+        <div class="stat-num">150+</div>
+        <div class="stat-label">Partner Colleges</div>
+      </div>
+      <div>
+        <div class="stat-num">12+</div>
+        <div class="stat-label">Years of Trust</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== About ===== -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text">
+        <h2>About Accurate Education</h2>
+        <p>Founded in Patna with a simple mission — to make quality higher education accessible to every deserving student in Bihar and beyond. We believe choosing the right college is one of the most important decisions in a student's life, and that decision should be made with clarity, not confusion.</p>
+        <p>Our experienced counsellors work closely with students and parents, understanding aspirations, budgets, and academic profiles before recommending the most suitable colleges and courses.</p>
+        <ul class="about-features">
+          <li><span class="check">✓</span> Honest, unbiased college recommendations</li>
+          <li><span class="check">✓</span> End-to-end admission support</li>
+          <li><span class="check">✓</span> Scholarship & education loan assistance</li>
+          <li><span class="check">✓</span> Hostel and accommodation guidance</li>
+        </ul>
+      </div>
+      <div class="about-visual">
+        <h3>Why Students Trust Us</h3>
+        <p>Over a decade of helping families make informed decisions — without false promises or hidden charges.</p>
+        <div class="highlight">
+          <strong>📍 Based in Patna, Bihar</strong><br/>
+          <span style="opacity:0.9; font-size:0.95rem;">Walk into our office or connect with us online — we make the process simple, every step of the way.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Courses ===== -->
+<section id="courses" class="courses">
+  <div class="container">
+    <h2>Courses We Help With</h2>
+    <p class="section-sub">From engineering to medical, management to design — we cover admissions across all major streams.</p>
+    <div class="courses-grid">
+      <div class="course-card">
+        <div class="course-icon">🩺</div>
+        <h3>MBBS & BDS</h3>
+        <p>Admissions in top medical and dental colleges across India and abroad — including NEET counselling support.</p>
+      </div>
+      <div class="course-card">
+        <div class="course-icon">⚙️</div>
+        <h3>Engineering (B.Tech)</h3>
+        <p>JEE counselling and direct admissions in private engineering colleges with strong placement records.</p>
+      </div>
+      <div class="course-card">
+        <div class="course-icon">📊</div>
+        <h3>MBA & BBA</h3>
+        <p>Management admissions in AICTE-approved institutes with specializations in finance, marketing, and HR.</p>
+      </div>
+      <div class="course-card">
+        <div class="course-icon">💊</div>
+        <h3>B.Pharma & D.Pharma</h3>
+        <p>Pharmacy admissions in PCI-approved colleges with hands-on training and placement support.</p>
+      </div>
+      <div class="course-card">
+        <div class="course-icon">🎨</div>
+        <h3>Design & Animation</h3>
+        <p>Fashion, interior, graphic and animation programs from leading creative institutes across India.</p>
+      </div>
+      <div class="course-card">
+        <div class="course-icon">💻</div>
+        <h3>BCA, MCA & IT</h3>
+        <p>Computer applications and IT courses with industry-aligned curriculum and tech placements.</p>
+      </div>
+      <div class="course-card">
+        <div class="course-icon">⚖️</div>
+        <h3>Law (BA-LLB / LLB)</h3>
+        <p>CLAT counselling and admissions to recognised law schools across the country.</p>
+      </div>
+      <div class="course-card">
+        <div class="course-icon">🌍</div>
+        <h3>Study Abroad</h3>
+        <p>End-to-end support for students aspiring to study in the UK, Canada, Germany, and Russia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Partners ===== -->
+<section id="partners">
+  <div class="container">
+    <h2>Our College Partners</h2>
+    <p class="section-sub">We are proud to be associated with reputed institutions across India that trust our counselling.</p>
+    <div class="partners-grid">
+      <div class="partner">Lovely Professional University</div>
+      <div class="partner">Chandigarh University</div>
+      <div class="partner">Sharda University</div>
+      <div class="partner">Galgotias University</div>
+      <div class="partner">Amity University</div>
+      <div class="partner">SRM Institute</div>
+      <div class="partner">Manipal University</div>
+      <div class="partner">Jain University</div>
+      <div class="partner">Parul University</div>
+      <div class="partner">GD Goenka</div>
+      <div class="partner">IILM</div>
+      <div class="partner">Bennett University</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Testimonials ===== -->
+<section id="testimonials" class="testimonials">
+  <div class="container">
+    <h2>What Students & Parents Say</h2>
+    <p class="section-sub">Real experiences from families who trusted us with their most important decisions.</p>
+    <div class="testimonials-grid">
+      <div class="testimonial">
+        <div class="stars">★★★★★</div>
+        <p>"Accurate Education guided me through the entire MBBS admission process. Their counsellors were patient and honest about every option. Today I'm studying in my dream college."</p>
+        <div class="author">
+          <div class="avatar">RK</div>
+          <div class="author-info">
+            <strong>Rahul Kumar</strong>
+            <span>MBBS Student, 2nd Year</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial">
+        <div class="stars">★★★★★</div>
+        <p>"As a parent, I was worried about choosing the right college for my daughter. The team explained every detail — fees, scholarships, hostel facilities. Highly recommended."</p>
+        <div class="author">
+          <div class="avatar">SS</div>
+          <div class="author-info">
+            <strong>Sunita Sharma</strong>
+            <span>Parent, Patna</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial">
+        <div class="stars">★★★★★</div>
+        <p>"I got admission in a top engineering college through their direct admission process. The team helped with documentation and even guided me on education loans."</p>
+        <div class="author">
+          <div class="avatar">AM</div>
+          <div class="author-info">
+            <strong>Aman Mishra</strong>
+            <span>B.Tech, CSE</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section id="faq">
+  <div class="container">
+    <h2>Frequently Asked Questions</h2>
+    <p class="section-sub">Everything you need to know before you reach out to us.</p>
+    <div class="faq-list">
+      <details open>
+        <summary>Do you charge any consultation fee?</summary>
+        <p>No. Our counselling sessions are completely free for students and parents. We only charge a transparent service fee at the time of admission, which is clearly explained upfront.</p>
+      </details>
+      <details>
+        <summary>Which states do you cover for admissions?</summary>
+        <p>We help with admissions in colleges across India — including Punjab, Delhi NCR, Karnataka, Tamil Nadu, Maharashtra, and many more. We also assist with study abroad programs.</p>
+      </details>
+      <details>
+        <summary>Can I visit your office in Patna?</summary>
+        <p>Absolutely. Our office is located in Patna and you are welcome to visit us with your parents for a free counselling session. You can also book a phone or WhatsApp consultation.</p>
+      </details>
+      <details>
+        <summary>Do you help with education loans and scholarships?</summary>
+        <p>Yes. We have tie-ups with several banks and NBFCs for education loans, and we guide students on merit-based and need-based scholarships offered by partner colleges.</p>
+      </details>
+      <details>
+        <summary>What documents are required for admission?</summary>
+        <p>Typically you'll need 10th & 12th marksheets, entrance exam scorecard (if applicable), Aadhaar, passport-size photos, and category certificate (if any). We provide a detailed checklist after counselling.</p>
+      </details>
+      <details>
+        <summary>How early should I contact you for admissions?</summary>
+        <p>The earlier the better — ideally right after your 12th board exams or entrance exam results. Early counselling gives you access to better seats, scholarships, and hostel options.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section id="contact" class="contact">
+  <div class="container">
+    <h2>Get in Touch</h2>
+    <p class="section-sub">Fill the form below and we'll connect with you on WhatsApp instantly. Or visit our Patna office.</p>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Talk to a Counsellor Today</h3>
+        <p>Free counselling, honest advice, and end-to-end admission support — all in one place.</p>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <strong>Office Address</strong>
+            <span>Boring Road, Patna, Bihar — 800001</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <strong>Phone / WhatsApp</strong>
+            <span>+91 98765 43210</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <strong>Email</strong>
+            <span>info@accurateeducation.in</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🕒</div>
+          <div>
+            <strong>Working Hours</strong>
+            <span>Mon – Sat: 10:00 AM – 7:00 PM</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- WhatsApp Form -->
+      <form onsubmit="return sendToWhatsApp(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" required placeholder="Your name" />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" required placeholder="10-digit mobile" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="course">Interested Course</label>
+          <select id="course" required>
+            <option value="">Select a course</option>
+            <option>MBBS / BDS</option>
+            <option>Engineering (B.Tech)</option>
+            <option>MBA / BBA</option>
+            <option>B.Pharma / D.Pharma</option>
+            <option>Design & Animation</option>
+            <option>BCA / MCA / IT</option>
+            <option>Law (BA-LLB / LLB)</option>
+            <option>Study Abroad</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="city">Your City</label>
+          <input type="text" id="city" required placeholder="e.g. Patna" />
+        </div>
+        <div class="form-group">
+          <label for="message">Message (optional)</label>
+          <textarea id="message" placeholder="Tell us your 12th percentage, entrance exam score, or any specific question..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send via WhatsApp</button>
+        <p class="whatsapp-note">You will be redirected to WhatsApp with your details pre-filled.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer>
+  <div class="container">
+    <div class="logo"><span class="logo-mark">A</span> Accurate Education</div>
+    <p>Patna's trusted partner for college admissions across India and abroad.</p>
+    <p class="tag">© 2026 Accurate Education. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ===== Tiny script for WhatsApp redirect (kept minimal) ===== -->
+<script>
+  function sendToWhatsApp(e) {
+    e.preventDefault();
+    const name = document.getElementById('name').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const course = document.getElementById('course').value;
+    const city = document.getElementById('city').value.trim();
+    const message = document.getElementById('message').value.trim();
+
+    // ⚠️ Replace this number with your actual WhatsApp number (with country code, no + or spaces)
+    const whatsappNumber = "919876543210";
+
+    const text =
+      `Hello Accurate Education,%0A%0A` +
+      `*Name:* ${encodeURIComponent(name)}%0A` +
+      `*Phone:* ${encodeURIComponent(phone)}%0A` +
+      `*Course:* ${encodeURIComponent(course)}%0A` +
+      `*City:* ${encodeURIComponent(city)}%0A` +
+      (message ? `*Message:* ${encodeURIComponent(message)}%0A` : '') +
+      `%0AI'd like to know more about admissions.`;
+
+    window.open(`[wa.me](https://wa.me/${whatsappNumber}?text=${text})`, '_blank');
+    return false;
+  }
+</script>
+</body>
+</html>
